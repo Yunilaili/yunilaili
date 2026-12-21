@@ -22,6 +22,7 @@
 [@piddlesjet](https://github.com/piddlesjet)
 [@pony-town-nominations](https://github.com/pony-town-nominations)
 [@pt-everypony](https://github.com/pt-everypony)
+[@pts-r0ttingeyes](https://github.com/pts-r0ttingeyes)
 <div align="center"> aura farming??? i guess???
   
   [@herebyguilty-pt](https://github.com/herebyguilty-pt)
